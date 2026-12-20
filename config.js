@@ -5,7 +5,7 @@
  */
 window.AUTOVAULT_CONFIG = {
   // Displayed at the top of the review page and inside review templates that use {shop}.
-  shopName: "AutoVault",
+  shopName: "Royal Car Shringar",
 
   // Short subtitle shown below your shop name.
   tagline: "Tap a rating below to get a quick draft you can customize & post on Google.",
