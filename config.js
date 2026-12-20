@@ -16,7 +16,8 @@ window.AUTOVAULT_CONFIG = {
   //      "https://g.page/r/YOUR_CODE/review"
   //   2. From Google Place ID Finder:
   //      "https://search.google.com/local/writereview?placeid=YOUR_PLACE_ID"
-  googleReviewUrl: "",
+  googleReviewUrl:
+    "https://search.google.com/local/writereview?placeid=ChIJTbkNu7JFKToRRpTGp_cNcXs&source=g.page.m._&laa=merchant-review-solicitation",
 
   // Default suggestion language: "random" | "english" | "hinglish"
   defaultLanguage: "random",
