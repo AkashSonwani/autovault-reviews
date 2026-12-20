@@ -1,0 +1,157 @@
+/**
+ * AutoVault Reviews — Suggestion Bank
+ * -----------------------------------
+ * Random review drafts grouped by star rating (1–5) and language (english / hinglish).
+ * Use "{shop}" anywhere you'd like your configured shopName inserted automatically.
+ *
+ * Tip: Keep these natural, varied, and honest. Once you share your exact shop type
+ * (e.g., car detailing, accessories, garage, retail), you can add business-specific drafts here.
+ */
+window.AUTOVAULT_REVIEWS = {
+  5: {
+    english: [
+      "Had a really great experience at {shop}. Everything was smooth, transparent, and handled professionally. Definitely coming back!",
+      "Super impressed with the service and attention to detail at {shop}. Friendly staff and worth every penny. Highly recommended!",
+      "Easily one of the best experiences I've had recently. {shop} really knows how to take care of their customers.",
+      "Quick service, honest pricing, and top-notch quality. Couldn't have asked for more from {shop}.",
+      "Visited {shop} today and left completely satisfied. The team is polite, knowledgeable, and delivers on time.",
+      "Five stars without a doubt! Clean setup, great communication, and really good work overall.",
+      "Genuine people and reliable service at {shop}. Glad I came here and will gladly recommend it to friends and family.",
+      "From start to finish, everything at {shop} felt effortless. Great quality and fair pricing.",
+      "Really happy with my visit to {shop}. They listened patiently to what I needed and got it done properly.",
+      "Consistent quality and welcoming staff. {shop} has definitely earned a repeat customer.",
+      "Loved the overall experience here. No unnecessary upselling, just honest advice and solid service.",
+      "Prompt, professional, and dependable. {shop} exceeded my expectations today!",
+    ],
+    hinglish: [
+      "{shop} pe experience bahut hi badhiya raha. Staff friendly hai aur kaam ekdum clean aur time pe hua. Fully satisfied!",
+      "Sach mein best service mili yahan. Price bhi genuine hai aur quality top class. Definitely dobara aaunga!",
+      "First time {shop} visit kiya aur maza aa gaya. Team bahut cooperative hai aur har cheez clearly explain ki.",
+      "Full 5 star deserve karte hain! Honest advice, fast service, aur koi extra drama nahi. Highly recommended.",
+      "Kaafi time baad itni achhi aur tension-free service mili. {shop} ko friends ko bhi zaroor suggest karunga.",
+      "Ekdum paisa vasool experience! Staff polite tha aur jo promise kiya wahi deliver kiya.",
+      "Bahut badiya kaam aur achha behaviour. Aaj kal aisi genuine jagah milna mushkil hai, good job {shop}!",
+      "Quality aur finishing dono lajawab thi. Time par kaam ho gaya, bilkul disappointed nahi hua.",
+      "Mujhe sabse achha yeh laga ki yahan koi faltu force nahi karta. Seedhi aur honest service mili {shop} pe.",
+      "Super smooth experience! Shuru se end tak sab properly handle kiya. Keep it up team!",
+      "Dil khush ho gaya service dekh kar. Pricing fair hai aur staff ka nature bahut achha hai.",
+      "Agar reliable aur trustworthy service chahiye toh {shop} best option hai. 10/10 experience!",
+    ],
+  },
+
+  4: {
+    english: [
+      "Very good experience at {shop} overall. Staff was helpful and the quality met my expectations. Would happily visit again.",
+      "Good service and fair pricing. Had to wait a little longer than expected, but the final result was worth it.",
+      "Really liked the work done at {shop}. Friendly team and clean setup, just a tiny bit of room to improve turnaround time.",
+      "Solid experience! Everything was handled well and the staff answered all my questions patiently.",
+      "Happy with my visit to {shop}. Quality is dependable and pricing feels reasonable for what you get.",
+      "Nice, reliable place with polite staff. A slightly faster checkout would make it an easy 5 stars.",
+      "Pretty satisfied overall. Good communication throughout and no surprises with the bill.",
+      "Great value and professional attitude at {shop}. Would definitely consider coming back.",
+      "Smooth experience for the most part. Really appreciate the honest guidance from the team.",
+      "Good quality and decent service speed. Overall a pleasant visit to {shop}.",
+      "Everything went well at {shop}. Just a minor wait during peak hours, otherwise no complaints at all.",
+      "Trustworthy place with good standards. Happy to recommend {shop} based on my visit today.",
+    ],
+    hinglish: [
+      "{shop} pe experience kaafi achha raha. Service aur quality dono sahi thi, thoda wait karna pada par overall happy hoon.",
+      "Bahut sahi jagah hai, staff helpful hai aur rate bhi reasonable lage. Bas timing thodi aur fast hoti toh 5 star pakke!",
+      "Overall achha kaam hua. Team ne patiently sab suna aur properly guide kiya. Dobara zaroor visit karunga.",
+      "Badhiya service aur fair pricing. Chhoti moti wait thi rush ki wajah se, baaki sab ekdum smooth tha.",
+      "Kaam ki quality achhi hai aur bill mein koi hidden charge nahi tha. Satisfied with {shop}.",
+      "Nice experience! Staff polite tha aur communication achhi rahi. Thoda aur quick ho jaye toh perfect hai.",
+      "Achha option hai area mein. Genuine kaam aur reliable team. Worth visiting.",
+      "Expectation ke hisaab se achhi service mili. Overall pleasant visit raha {shop} pe.",
+      "Kaafi smooth experience tha mostly. Quality achhi thi aur log friendly hain.",
+      "Paisa vasool hi raha almost. Thoda rush tha isliye time laga, warna koi complaint nahi hai.",
+      "Trustworthy place hai. Mujhe jo chahiye tha wo properly mil gaya bina kisi jhanjhat ke.",
+      "Good job {shop} team! Service achhi hai, bas thodi si speed improve ho sakti hai peak hours mein.",
+    ],
+  },
+
+  3: {
+    english: [
+      "Decent experience at {shop}. Nothing major to complain about, though it wasn't anything extraordinary either.",
+      "Average visit overall. The work got done, and pricing was fair, but the service felt a bit slow today.",
+      "Okay experience at {shop}. Staff was polite enough, though communication and wait time could be better.",
+      "It was fine for a quick visit. Quality is acceptable for the price, with some room for improvement.",
+      "Mixed feelings about my visit. Some things were handled well, while the waiting experience felt disorganized.",
+      "Neither bad nor amazing—pretty standard service overall at {shop}.",
+      "Got what I needed, though I expected a little more attention to detail.",
+      "Reasonable pricing and an average overall experience. With better coordination, {shop} could be much better.",
+      "Service was okay, not bad at all, just took longer than I had hoped.",
+      "Fair enough experience. Would appreciate clearer time estimates on future visits.",
+      "Satisfactory work overall, though the customer handling could be a bit more proactive.",
+      "Decent place if you're nearby, just room to polish the overall experience.",
+    ],
+    hinglish: [
+      "{shop} pe experience theek-thaak raha. Kaam ho gaya par kuch extra special nahi laga.",
+      "Average visit tha overall. Price sahi hai lekin service thodi slow thi aaj.",
+      "Chal gaya kaam, na bahut achha na bahut bura. Wait time aur communication thoda better ho sakta tha.",
+      "Okayish experience raha. Staff polite tha, par thodi aur professionalism aur speed ki zaroorat hai.",
+      "Rate reasonable the par finishing/detailing aur better ho sakti thi. Fair enough for once.",
+      "Mixed experience tha {shop} pe. Kuch cheezein achhi lagi, par management thoda disorganized laga.",
+      "Normal service thi bilkul. Time estimate agar clear batate toh aur achha lagta.",
+      "Theek hai agar aas paas ho toh, bas overall flow thoda improve karna chahiye.",
+      "Kaam mil gaya jo chahiye tha, par ummeed se thoda zyada time lag gaya.",
+      "Decent place hai, par customer follow-up aur coordination better ho sakta hai.",
+      "Average experience raha mera. Improvement ka kaafi scope hai abhi.",
+      "Bura nahi tha, par 5 star wala feel bhi nahi aaya. Thoda polish ki zaroorat hai.",
+    ],
+  },
+
+  2: {
+    english: [
+      "Below my expectations today at {shop}. The wait was too long and communication could have been much better.",
+      "Not very satisfied with the visit. Staff seemed rushed and a few things weren't handled carefully.",
+      "Experience at {shop} felt underwhelming. Pricing seemed slightly high for the quality delivered.",
+      "Had to follow up multiple times to get updates. Hope the team improves coordination soon.",
+      "Disappointing overall—the work took much longer than promised and wasn't quite up to the mark.",
+      "Service wasn't great during my visit. Friendly attitude matters, and things felt a bit disorganized today.",
+      "I expected better from {shop} based on the ratings. There's definitely room for improvement here.",
+      "Average-to-poor experience this time. Would appreciate clearer pricing and better time management.",
+      "Left feeling a bit let down. The final result wasn't as neat as I had hoped.",
+      "Had some avoidable issues during the visit. Hoping {shop} takes feedback seriously and improves.",
+    ],
+    hinglish: [
+      "{shop} pe experience expectations ke hisaab se nahi raha. Wait kaafi zyada tha aur update bhi properly nahi mila.",
+      "Zyada satisfied nahi hoon aaj ki visit se. Staff rush mein laga aur kaam properly handle nahi hua.",
+      "Thoda disappointing raha. Price ke hisaab se quality aur service dono better honi chahiye thi.",
+      "Baar baar follow up karna pada status ke liye. Coordination improve karne ki zaroorat hai.",
+      "Jo time diya tha usse kaafi zyada lag gaya aur result bhi utna clean nahi tha.",
+      "Service kaafi slow aur disorganized lagi aaj. Umeed se kaafi kam tha experience.",
+      "Reviews dekh kar aaya tha par mujhe utna achha experience nahi mila {shop} pe.",
+      "Pricing aur time management dono mein clarity ki kami lagi. Hope next time better ho.",
+      "Thoda let down feel hua. Thoda aur dhyaan diya jata toh achha experience ban sakta tha.",
+      "Chhoti problems thi jo easily avoid ho sakti thi. Feedback pe kaam karna chahiye team ko.",
+    ],
+  },
+
+  1: {
+    english: [
+      "Very disappointing experience at {shop}. Poor communication, long wait times, and the issue wasn't resolved properly.",
+      "Not happy with the service at all. Staff didn't seem attentive and my concerns weren't taken seriously.",
+      "Unfortunately, I had a bad experience here. The work didn't meet basic expectations and I wouldn't return.",
+      "Poor experience from start to finish at {shop}. Definitely expected much better professionalism.",
+      "Wasted a lot of time waiting with no clear updates. Really needs better management.",
+      "Very dissatisfied with the quality and overall attitude during my visit. Cannot recommend based on today.",
+      "Had a frustrating experience at {shop}. Pricing wasn't communicated clearly and the outcome was disappointing.",
+      "The service fell far short of what was promised. Hoping the management looks into this seriously.",
+      "Unpleasant visit overall. Basic customer care and attention to detail were missing.",
+      "Really disappointed today. I hope {shop} improves its service standards for future customers.",
+    ],
+    hinglish: [
+      "{shop} pe mera experience bahut kharab raha. Na proper communication thi aur na hi time par kaam hua.",
+      "Service se bilkul khush nahi hoon. Staff ne properly suna bhi nahi aur kaafi wait karwana pada.",
+      "Unfortunately bad experience raha. Basic expectations bhi poori nahi hui, dobara nahi aaunga.",
+      "Shuru se end tak disappointing tha. Professionalism aur customer handling kaafi weak lagi.",
+      "Kaafi time waste hua bina kisi clear update ke. Management ko seriously improve karna chahiye.",
+      "Quality aur behaviour dono se satisfied nahi hoon aaj. Filhal recommend nahi kar sakta.",
+      "Bahut frustrating experience raha {shop} pe. Pricing pehle clear nahi batayi aur result bhi achha nahi tha.",
+      "Jo promise kiya tha uske hisaab se bilkul service nahi mili. Bahut disappointed.",
+      "Aaj ka visit bilkul achha nahi raha. Basic customer care aur dhyaan dono missing the.",
+      "Umeed karta hoon management is feedback ko seriously le aur apni service better kare.",
+    ],
+  },
+};

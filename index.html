@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#1d4ed8" />
+    <title>AutoVault · Quick Review</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <section class="card" aria-label="Customer review helper">
+        <header class="brand-header">
+          <div id="brandBadge" class="brand-badge" aria-hidden="true">AV</div>
+          <h1 id="brandTitle" class="brand-title">AutoVault</h1>
+          <p id="brandSubtitle" class="brand-subtitle">
+            Tap a rating below to get a quick draft you can customize &amp; post on Google.
+          </p>
+        </header>
+
+        <div id="setupNotice" class="notice-banner hidden" role="status">
+          <strong>Setup needed:</strong> Paste your shop's Google Maps review link into
+          <code>config.js</code> (<code>googleReviewUrl</code>) before printing your QR code.
+        </div>
+
+        <div class="section-label">
+          <span>1. Choose your rating</span>
+          <span>1–5 stars</span>
+        </div>
+
+        <div class="star-row" role="group" aria-label="Star rating">
+          <button type="button" class="star-btn" data-rating="1" aria-label="1 star" aria-pressed="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 2.2l2.92 5.91 6.53.95-4.72 4.6 1.11 6.5L12 17.09l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.2z" />
+            </svg>
+            <span class="star-num">1</span>
+          </button>
+          <button type="button" class="star-btn" data-rating="2" aria-label="2 stars" aria-pressed="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 2.2l2.92 5.91 6.53.95-4.72 4.6 1.11 6.5L12 17.09l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.2z" />
+            </svg>
+            <span class="star-num">2</span>
+          </button>
+          <button type="button" class="star-btn" data-rating="3" aria-label="3 stars" aria-pressed="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 2.2l2.92 5.91 6.53.95-4.72 4.6 1.11 6.5L12 17.09l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.2z" />
+            </svg>
+            <span class="star-num">3</span>
+          </button>
+          <button type="button" class="star-btn" data-rating="4" aria-label="4 stars" aria-pressed="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 2.2l2.92 5.91 6.53.95-4.72 4.6 1.11 6.5L12 17.09l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.2z" />
+            </svg>
+            <span class="star-num">4</span>
+          </button>
+          <button type="button" class="star-btn" data-rating="5" aria-label="5 stars" aria-pressed="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 2.2l2.92 5.91 6.53.95-4.72 4.6 1.11 6.5L12 17.09l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.2z" />
+            </svg>
+            <span class="star-num">5</span>
+          </button>
+        </div>
+
+        <p id="ratingStatus" class="rating-status" aria-live="polite">
+          Tap a star above to generate a suggestion
+        </p>
+
+        <div class="section-label">
+          <span>2. Suggestion language</span>
+        </div>
+
+        <div class="lang-group" role="group" aria-label="Language preference">
+          <button type="button" class="lang-pill is-active" data-lang="random" aria-pressed="true">
+            Random Mix
+          </button>
+          <button type="button" class="lang-pill" data-lang="english" aria-pressed="false">
+            English
+          </button>
+          <button type="button" class="lang-pill" data-lang="hinglish" aria-pressed="false">
+            Hinglish
+          </button>
+        </div>
+
+        <div class="editor-header">
+          <span class="section-label" style="margin-bottom: 0;">3. Your review draft</span>
+          <span id="langBadge" class="lang-badge hidden">English</span>
+        </div>
+
+        <textarea
+          id="reviewText"
+          class="review-textarea"
+          placeholder="Tap 1 to 5 stars above and a matching review suggestion will appear here automatically..."
+          aria-label="Suggested review text"
+        ></textarea>
+
+        <p id="editHint" class="edit-hint">
+          Feel free to edit or personalize this draft so it reflects your real visit.
+        </p>
+
+        <div class="secondary-actions">
+          <button type="button" id="shuffleBtn" class="btn-secondary" disabled>
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M16 3h5v5" />
+              <path d="M4 20L21 3" />
+              <path d="M21 16v5h-5" />
+              <path d="M15 15l6 6" />
+              <path d="M4 4l5 5" />
+            </svg>
+            <span>New Suggestion</span>
+          </button>
+
+          <button type="button" id="copyBtn" class="btn-secondary" disabled>
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="9" y="9" width="13" height="13" rx="2" ry="2" />
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+            </svg>
+            <span id="copyBtnLabel">Copy Text</span>
+          </button>
+        </div>
+
+        <button type="button" id="submitBtn" class="btn-primary" disabled>
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+            <polyline points="15 3 21 3 21 9" />
+            <line x1="10" y1="14" x2="21" y2="3" />
+          </svg>
+          <span id="submitBtnLabel">Copy &amp; Open Google Reviews</span>
+        </button>
+
+        <div id="feedbackPanel" class="feedback-panel hidden" role="status" aria-live="polite"></div>
+
+        <div class="steps-footer" aria-label="How it works">
+          <div class="step-item">
+            <div class="step-num">1</div>
+            <div>Tap stars</div>
+          </div>
+          <div class="step-item">
+            <div class="step-num">2</div>
+            <div>Edit if you like</div>
+          </div>
+          <div class="step-item">
+            <div class="step-num">3</div>
+            <div>Paste on Google</div>
+          </div>
+        </div>
+      </section>
+
+      <p id="footerMeta" class="page-meta"></p>
+    </main>
+
+    <script src="config.js"></script>
+    <script src="reviews.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
