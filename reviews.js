@@ -155,3 +155,276 @@ window.AUTOVAULT_REVIEWS = {
     ],
   },
 };
+
+/**
+ * Modular Review Parts (used automatically after handcrafted drafts are exhausted
+ * on a device, creating thousands of unique, natural-sounding combinations).
+ */
+window.AUTOVAULT_REVIEW_PARTS = {
+  5: {
+    english: {
+      openers: [
+        "Had a fantastic visit to {shop} today.",
+        "Really impressed with {shop}.",
+        "Brought my car to {shop} and couldn't be happier.",
+        "Great experience getting car accessories at {shop}.",
+        "Top-notch car shringar service at {shop}.",
+        "Visited {shop} for the first time and loved it.",
+        "Easily one of the best car accessory shops around.",
+      ],
+      details: [
+        "The fitting was super clean and the staff knew exactly what they were doing.",
+        "Good variety of genuine products with honest advice and no pushy upselling.",
+        "Pricing felt completely fair and the finishing on my car looks crisp.",
+        "The team handled my car carefully and finished everything right on time.",
+        "Polite staff, transparent rates, and really solid workmanship overall.",
+        "Everything was installed neatly without any shortcuts or messy work.",
+        "They listened patiently to my requirements and suggested the best options.",
+        "Product quality feels durable and the final look exceeded my expectations.",
+      ],
+      closers: [
+        "Highly recommended to anyone looking to upgrade their car!",
+        "Definitely coming back to {shop} next time.",
+        "Five stars without a second thought.",
+        "Worth every rupee—glad I chose {shop}.",
+        "Will happily recommend this shop to friends and family.",
+        "Keep up the great work, team!",
+      ],
+    },
+    hinglish: {
+      openers: [
+        "{shop} pe aaj ka experience bahut hi badhiya raha.",
+        "Apni gaadi ka kaam {shop} pe karwaya aur bahut khush hoon.",
+        "Sach mein mast car shringar shop hai {shop}.",
+        "First time {shop} visit kiya aur kaam dil jeet gaya.",
+        "Car accessories ke liye {shop} ekdum best jagah lagi.",
+        "Bahut hi smooth aur tension-free visit raha {shop} pe.",
+        "Yahan ki service dekh kar maza aa gaya.",
+      ],
+      details: [
+        "Fitting ekdum clean hui aur staff bahut cooperative tha.",
+        "Genuine products ka achha collection hai aur rate bhi bilkul sahi lage.",
+        "Team ne gaadi ka poora dhyaan rakh ke neat kaam kiya.",
+        "Honest suggestion diya aur koi faltu extra cheez force nahi ki.",
+        "Quality top class hai aur kaam bilkul time pe complete ho gaya.",
+        "Bill transparent tha aur finishing ummeed se bhi better nikli.",
+        "Har option clearly explain kiya aur best cheez suggest ki.",
+        "Wiring aur fitting dono mein bilkul neatness thi.",
+      ],
+      closers: [
+        "Highly recommended—dobara zaroor aaunga!",
+        "Ekdum paisa vasool experience raha!",
+        "Full 5 star deserve karte hain.",
+        "Friends aur family ko bhi {shop} zaroor suggest karunga.",
+        "Keep it up {shop} team!",
+        "Aise hi badhiya kaam karte raho.",
+      ],
+    },
+  },
+
+  4: {
+    english: {
+      openers: [
+        "Had a very good experience at {shop}.",
+        "Overall a pleasant visit to {shop} today.",
+        "Good experience getting my car upgraded at {shop}.",
+        "Visited {shop} for car accessories and left happy.",
+        "Solid car shringar shop with dependable service.",
+        "Pretty satisfied with my visit to {shop}.",
+      ],
+      details: [
+        "Quality is good and the fitting was done neatly, though there was a slight wait.",
+        "Staff was polite and helpful, and pricing felt reasonable overall.",
+        "Nice variety of accessories with honest guidance from the team.",
+        "Everything turned out clean; just a slightly quicker turnaround would make it perfect.",
+        "Rates were transparent and the work met my expectations.",
+        "Good attention to detail, even though it was a bit busy during my visit.",
+        "Helpful staff and reliable products for the price.",
+      ],
+      closers: [
+        "Would happily visit again.",
+        "Easy 4 stars—just a tiny bit of room to speed things up.",
+        "Happy to recommend {shop}.",
+        "Good value overall, will come back next time.",
+        "Definitely a trustworthy option nearby.",
+      ],
+    },
+    hinglish: {
+      openers: [
+        "{shop} pe experience kaafi achha raha.",
+        "Overall pleasant visit tha {shop} pe aaj.",
+        "Gaadi ke kaam ke liye {shop} aaya tha aur achha laga.",
+        "Car accessories ke liye badhiya shop hai {shop}.",
+        "Kaafi satisfied hoon aaj ki visit se.",
+        "Achhi service mili {shop} pe.",
+      ],
+      details: [
+        "Quality aur fitting dono sahi thi, bas rush ki wajah se thoda wait karna pada.",
+        "Staff helpful aur polite hai, aur rate bhi reasonable lage.",
+        "Collection achha hai aur team ne properly guide kiya.",
+        "Kaam neat hua hai, bas timing thodi aur fast hoti toh perfect ho jata.",
+        "Pricing clear thi aur koi hidden charge nahi tha.",
+        "Finishing achhi rahi aur kaam expectations ke hisaab se hua.",
+        "Genuine products hain aur behaviour bhi friendly hai.",
+      ],
+      closers: [
+        "Dobara zaroor visit karunga.",
+        "Thodi speed improve ho toh 5 star pakke!",
+        "Achha option hai, recommend karunga.",
+        "Overall paisa vasool hi raha.",
+        "Good job {shop} team!",
+      ],
+    },
+  },
+
+  3: {
+    english: {
+      openers: [
+        "Decent visit to {shop} today.",
+        "Average experience overall at {shop}.",
+        "Visited {shop} for some car work and it was okay.",
+        "Fairly standard experience at {shop}.",
+        "Mixed feelings about my visit to {shop}.",
+        "My experience at {shop} was alright.",
+      ],
+      details: [
+        "The fitting got done fine, though waiting time was longer than expected.",
+        "Pricing was reasonable, but the overall finishing could be neater.",
+        "Staff was polite enough, though communication about timing could be clearer.",
+        "Product quality is acceptable for the price with some room for improvement.",
+        "Got what I needed, though the workflow felt a bit disorganized.",
+        "Neither bad nor standout—just okay service overall.",
+      ],
+      closers: [
+        "Okay for a quick visit.",
+        "With better coordination it could easily be better.",
+        "Would appreciate clearer time estimates next time.",
+        "Room to polish the overall experience.",
+        "Fair enough overall.",
+      ],
+    },
+    hinglish: {
+      openers: [
+        "{shop} pe experience theek-thaak raha.",
+        "Average visit tha aaj {shop} pe.",
+        "Gaadi ke kaam ke liye gaya tha, overall okay raha.",
+        "Normal service mili {shop} pe.",
+        "Mixed experience raha mera aaj.",
+        "Bura nahi tha, par average hi laga.",
+      ],
+      details: [
+        "Kaam ho gaya par wait time ummeed se thoda zyada tha.",
+        "Price sahi hai par finishing aur neat ho sakti thi.",
+        "Staff polite tha, bas timing ka update clear nahi mila.",
+        "Quality rate ke hisaab se theek hai par improvement ka scope hai.",
+        "Rush ke time coordination thoda disorganized laga.",
+        "Na bahut achha na bahut bura, bilkul standard kaam tha.",
+      ],
+      closers: [
+        "Chhote kaam ke liye theek hai.",
+        "Thodi speed aur management improve honi chahiye.",
+        "Clear time estimate mile toh better hoga.",
+        "Next time ummeed hai aur achha hoga.",
+        "Fair enough overall.",
+      ],
+    },
+  },
+
+  2: {
+    english: {
+      openers: [
+        "Below my expectations today at {shop}.",
+        "Left feeling a bit disappointed after visiting {shop}.",
+        "Not very satisfied with my visit to {shop}.",
+        "Expected a smoother experience at {shop}.",
+        "My visit to {shop} could have gone much better.",
+      ],
+      details: [
+        "The wait was too long and updates weren't communicated properly.",
+        "Staff seemed rushed and a few fitting details felt careless.",
+        "Pricing felt slightly high compared to the finish delivered.",
+        "Had to follow up more than once just to know the status.",
+        "The installation took longer than promised and wasn't very neat.",
+        "Coordination felt disorganized during the visit.",
+      ],
+      closers: [
+        "Hope the team improves time management soon.",
+        "Definitely room to improve quality control.",
+        "Would appreciate clearer pricing before work starts.",
+        "Hoping future visits are handled better.",
+      ],
+    },
+    hinglish: {
+      openers: [
+        "{shop} pe experience expectations ke hisaab se nahi raha.",
+        "Thoda disappointing visit tha {shop} pe aaj.",
+        "Zyada satisfied nahi hoon aaj ki service se.",
+        "Umeed se kaafi kam raha experience.",
+        "Behtar kaam ki ummeed thi {shop} se.",
+      ],
+      details: [
+        "Wait kaafi zyada tha aur update bhi time pe nahi mila.",
+        "Staff rush mein laga aur fitting utni carefully nahi hui.",
+        "Price ke hisaab se finishing aur quality better honi chahiye thi.",
+        "Status ke liye baar baar poochna pada.",
+        "Jo time bataya tha usse kaafi zyada lag gaya.",
+        "Coordination kaafi weak aur slow laga.",
+      ],
+      closers: [
+        "Management ko time management improve karna chahiye.",
+        "Hope next time service better ho.",
+        "Quality aur finishing pe aur dhyaan dene ki zaroorat hai.",
+        "Feedback seriously liya jaye toh achha hoga.",
+      ],
+    },
+  },
+
+  1: {
+    english: {
+      openers: [
+        "Very disappointing experience at {shop}.",
+        "Unfortunately, I had a poor visit to {shop} today.",
+        "Not happy with the service at {shop} at all.",
+        "Frustrating experience from start to finish at {shop}.",
+        "Really let down by my visit to {shop}.",
+      ],
+      details: [
+        "Communication was poor, the wait was long, and the fitting wasn't done properly.",
+        "Staff didn't seem attentive and my concerns weren't addressed carefully.",
+        "The workmanship fell well short of basic expectations.",
+        "Pricing wasn't explained clearly upfront and the final result was disappointing.",
+        "A lot of time was wasted without clear updates on my car.",
+        "Basic customer care and careful handling were missing.",
+      ],
+      closers: [
+        "Cannot recommend based on today's visit.",
+        "Really hope management improves service standards.",
+        "Wouldn't return unless things improve noticeably.",
+        "Expected far better professionalism.",
+      ],
+    },
+    hinglish: {
+      openers: [
+        "{shop} pe mera experience bahut kharab raha.",
+        "Unfortunately bahut disappointing visit thi aaj.",
+        "Service se bilkul bhi khush nahi hoon.",
+        "Shuru se end tak frustrating experience raha {shop} pe.",
+        "Bahut let down feel hua aaj ki service se.",
+      ],
+      details: [
+        "Na proper communication thi aur na hi fitting sahi se hui.",
+        "Staff ne properly suna bhi nahi aur kaafi wait karwana pada.",
+        "Kaam ka standard basic expectations se bhi neeche tha.",
+        "Pricing pehle clear nahi batayi aur result bhi achha nahi tha.",
+        "Bina kisi clear update ke kaafi time waste hua.",
+        "Basic customer care aur gaadi ki care dono missing the.",
+      ],
+      closers: [
+        "Filhal recommend nahi kar sakta.",
+        "Management ko seriously improve karne ki zaroorat hai.",
+        "Dobara aane ka mann nahi hai jab tak quality na sudhre.",
+        "Bahut disappointed raha aaj.",
+      ],
+    },
+  },
+};
